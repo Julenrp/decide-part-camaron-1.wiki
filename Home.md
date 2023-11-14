@@ -1,0 +1,1 @@
+Bienvenido a la wiki de decide-part-camaron-1, aquí expondremos todo lo relacionado con nuestro proyecto dividido en diferentes apartados
